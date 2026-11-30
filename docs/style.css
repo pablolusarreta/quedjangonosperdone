@@ -105,7 +105,7 @@ nav {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2)),
+    background: linear-gradient(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.4)),
         url('img/imgFondo.webp');
     background-size: cover;
     background-position: bottom;
@@ -117,8 +117,14 @@ nav {
     text-align: center;
 }
 
-.hero h1 {
+.hero h1, .hero p {
     font-size: 6em;
+    font-weight: 400;
+    text-shadow:
+        -1px -1px 0 #000,
+        1px -1px 0 #000,
+        -1px 1px 0 #000,
+        1px 1px 0 #000;
     margin-bottom: 10px;
 }
 
@@ -162,11 +168,12 @@ h2>a {
     background-color: black;
     color: #fff;
     text-decoration: none;
+    white-space: nowrap;
     font-weight: 400;
     padding: 0.3rem 1rem 0.5rem 1rem;
     border-radius: 0.5rem;
     vertical-align: middle;
-    margin: auto 3rem;
+    margin: auto 4rem;
     transition: color 0.5s;
 }
 
